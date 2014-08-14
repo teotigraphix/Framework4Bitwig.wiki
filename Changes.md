@@ -1,3 +1,7 @@
+
+# v0.1.2
+* Re-enabled VU Observers in TrackBankProxy & MasterTrackProxy.
+
 # v0.1.1
 Fully API compatible to last version
 * AbstractControlSurface
