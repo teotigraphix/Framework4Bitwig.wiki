@@ -1,4 +1,5 @@
-# v0.1.1 - Fully API compatible to last version
+# v0.1.1
+Fully API compatible to last version
 * AbstractControlSurface
     * Added new getDisplay function. Use instead of direct accessing display.
     * Improvement for handling note off messages
