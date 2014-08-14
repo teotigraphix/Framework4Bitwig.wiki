@@ -1,6 +1,6 @@
-
 # v0.1.2
-* Re-enabled VU Observers in TrackBankProxy & MasterTrackProxy.
+* TrackBankProxy, MasterTrackProxy
+    * Re-enabled VU Observers.
 
 # v0.1.1
 Fully API compatible to last version
