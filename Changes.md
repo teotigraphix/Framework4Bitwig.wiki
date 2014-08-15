@@ -1,3 +1,7 @@
+# v0.1.3
+* New class CursorClipProxy
+* Code cleanup
+
 # v0.1.2
 * TrackBankProxy, MasterTrackProxy
     * Re-enabled VU Observers.
