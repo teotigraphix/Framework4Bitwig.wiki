@@ -1,3 +1,7 @@
+# v0.1.4
+* Added feature to consume a pressed surface button. This allows to prevent the button UP event.
+* Added CursorClipProxy.clearRow
+
 # v0.1.3
 * New class CursorClipProxy
 * Code cleanup
