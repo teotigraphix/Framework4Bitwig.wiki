@@ -1,5 +1,5 @@
 # v0.1.5 (Unreleased)
-Fully API compatible to last version
+* CursorClipProxy: Renamed setStep to toggleStep. Added new setStep function. This is an incompatibility to the last version.
 * 8 track window now scrolls to the newly selected track (selected in Bitwig).
 * Memory savings due to change from inline functions to class functions.
 * Added Arranger and Mixer class. Note that the Bitwig API is a bit experimental in that area. Might crash Bitwig.
