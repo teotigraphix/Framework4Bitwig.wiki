@@ -1,14 +1,24 @@
+# v0.1.5 (Unreleased)
+Fully API compatible to last version
+* 8 track window now scrolls to the newly selected track (selected in Bitwig).
+* Memory savings due to change from inline functions to class functions.
+* Added Arranger and Mixer class. Note that the Bitwig API is a bit experimental in that area. Might crash Bitwig.
+* Set License to LGPL
+
 # v0.1.4
+Fully API compatible to last version
 * Added feature to consume a pressed surface button. This allows to prevent the button UP event.
 * Added CursorClipProxy.clearRow
 
 # v0.1.3
+Fully API compatible to last version
 * New class CursorClipProxy
 * Code cleanup
 
 # v0.1.2
+Fully API compatible to last version
 * TrackBankProxy, MasterTrackProxy
-    * Re-enabled VU Observers.
+* Re-enabled VU Observers.
 
 # v0.1.1
 Fully API compatible to last version
