@@ -4,7 +4,9 @@
   - Model.getCurrentTrackBank
   - Model.getEffectTrackBank
   - TrackBankProxy.TrackState must be renamed to just TrackState
-* TrackBankProxy: Tracks have now an **exists** flag.
+* TrackBankProxy: 
+  - Tracks have now an **exists** flag.
+  - Listener to watch playing notes of current track.
 * CursorClipProxy: Renamed setStep to toggleStep. Added new setStep function. This is an incompatibility to the last version.
 * 8 track window now scrolls to the newly selected track (selected in Bitwig).
 * Memory savings due to change from inline functions to class functions.
