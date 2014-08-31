@@ -1,4 +1,9 @@
 # v0.1.5 (Unreleased)
+* Added EffectTrackBankProxy
+  - Model.toggleCurrentTrackBank
+  - Model.getCurrentTrackBank
+  - Model.getEffectTrackBank
+  - TrackBankProxy.TrackState must be renamed to just TrackState
 * CursorClipProxy: Renamed setStep to toggleStep. Added new setStep function. This is an incompatibility to the last version.
 * 8 track window now scrolls to the newly selected track (selected in Bitwig).
 * Memory savings due to change from inline functions to class functions.
