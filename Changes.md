@@ -1,4 +1,4 @@
-# v0.1.5 (Unreleased)
+# v0.1.5
 * Added EffectTrackBankProxy
   - Model.toggleCurrentTrackBank
   - Model.getCurrentTrackBank
@@ -8,6 +8,7 @@
   - Tracks have now an **exists** flag.
   - Listener to watch playing notes of current track.
 * CursorClipProxy: Renamed setStep to toggleStep. Added new setStep function. This is an incompatibility to the last version.
+* AbstractDisplay: Added showNotification
 * 8 track window now scrolls to the newly selected track (selected in Bitwig).
 * Memory savings due to change from inline functions to class functions.
 * Added Arranger and Mixer class. Note that the Bitwig API is a bit experimental in that area. Might crash Bitwig.
