@@ -1,3 +1,8 @@
+# v0.1.6 (Unreleased)
+Fully API compatible to last version
+* Added fine parameter to TransportProxy.changeTempo
+* Added TransportProxy.getTempo function
+
 # v0.1.5
 * Added EffectTrackBankProxy
   - Model.toggleCurrentTrackBank
