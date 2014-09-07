@@ -1,9 +1,22 @@
 # v0.1.6 (Unreleased)
 Fully API compatible to last version
+* Model
+  - Constructor can be parametrized with the number of tracks, scenes and sends.
+  - new function Model.isEffectTrackBankActive
+* TrackBankProxy
+  - Constructor can be parametrized with the number of tracks, scenes and sends.
+* EffectTrackBankProxy
+  - Constructor can be parametrized with the number of tracks and scenes.
 * TransportProxy
   - Stores state of launcher overdub in TransportProxy.isLauncherOverdub
   - Added fine parameter to TransportProxy.changeTempo
   - Added TransportProxy.getTempo function
+* CursorDeviceProxy
+  - New function CursorDeviceProxy.canSelectPreviousFX
+  - New function CursorDeviceProxy.prototype.canSelectNextFX
+* ApplicationProxy
+  - Stores the current perspective in ApplicationProxy.perspective
+* Bugfix: setPendingMode did not work on first call if the mode was identical to the default mode
 
 # v0.1.5
 * Added EffectTrackBankProxy
