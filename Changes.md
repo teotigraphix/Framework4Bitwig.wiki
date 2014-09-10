@@ -1,4 +1,11 @@
-# v0.1.6 (Unreleased)
+# v0.1.7 (Unreleased)
+* New function Model.hasRecordingState
+* New function AbstractControlSurface.getView
+* New function createDeviceDiscoveryPairs to lookup 'simple' devices
+* Removed function Scales.getSequencerColor which was identical to Scales.getColor
+* Removed specific Push colors from Scales.getColor, you can now set the colors of your controller view the new Scales.SCALE_COLOR_XXX attributes.
+
+# v0.1.6
 Fully API compatible to last version
 * Model
   - Constructor can be parametrized with the number of tracks, scenes and sends.
