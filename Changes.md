@@ -1,4 +1,9 @@
-# v0.1.7 (Unreleased)
+# v0.1.8 (Unreleased)
+* New function Scales.getDrumRangeText
+* New function Scales.formatDrumNote
+* New function Scales.formatNoteAndOctave
+
+# v0.1.7
 * New function Model.hasRecordingState
 * New function AbstractControlSurface.getView
 * New function createDeviceDiscoveryPairs to lookup 'simple' devices
