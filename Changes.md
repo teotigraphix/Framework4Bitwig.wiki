@@ -2,6 +2,10 @@
 * New function Scales.getDrumRangeText
 * New function Scales.formatDrumNote
 * New function Scales.formatNoteAndOctave
+* Moved AbstractView to new view class.
+* Added new base class AbstractSessionView.
+* Fixed previously introduced bug in AbstractControlSurface.isPressed
+* Fixed problem with clip recording counter if controller has a different pad number as 64.
 
 # v0.1.7
 * New function Model.hasRecordingState
