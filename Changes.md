@@ -1,4 +1,4 @@
-# v0.1.8 (Unreleased)
+# v0.1.8
 * New function Scales.getDrumRangeText
 * New function Scales.formatDrumNote
 * New function Scales.formatNoteAndOctave
