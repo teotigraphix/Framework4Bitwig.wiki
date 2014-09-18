@@ -1,3 +1,12 @@
+# v0.1.9 (unreleased)
+* Update API for 1.1 in ApplicationProxy.
+* Update API for 1.1 in ArrangerProxy.
+* Update API for 1.1 in CursorDeviceProxy.
+* Update API for 1.1 in MixerProxy.
+* Update API for 1.1 in TransportProxy.
+* Arranger not experimental anymore, remove comment and param to create.
+* Added PreferencesProxy stub (need to figure out how the system works).
+
 # v0.1.8
 * New function Scales.getDrumRangeText
 * New function Scales.formatDrumNote
