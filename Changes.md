@@ -1,5 +1,12 @@
 # v0.1.9 (unreleased)
-Fully API compatible to last version
+Requires Bitwig 1.1
+* Added support for Polyphinc Aftertouch
+* TransportProxy.setCrossfade
+* New functions in AbstractTrackBankProxy
+    - getCrossfadeMode
+    - setCrossfadeMode
+    - toggleCrossfadeMode
+
 * Update API for 1.1 in ApplicationProxy.
 * Update API for 1.1 in ArrangerProxy.
 * Update API for 1.1 in CursorDeviceProxy.
