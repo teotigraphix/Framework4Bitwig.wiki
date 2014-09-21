@@ -1,18 +1,16 @@
 # v0.1.9 (unreleased)
 Requires Bitwig 1.1
-* Added support for Polyphinc Aftertouch
+* Added support for Polyphonic Aftertouch
 * TransportProxy.setCrossfade
 * New functions in AbstractTrackBankProxy
     - getCrossfadeMode
     - setCrossfadeMode
     - toggleCrossfadeMode
-
 * Update API for 1.1 in ApplicationProxy.
-* Update API for 1.1 in ArrangerProxy.
+* Update API for 1.1 in ArrangerProxy (no-longer experimental).
 * Update API for 1.1 in CursorDeviceProxy.
-* Update API for 1.1 in MixerProxy.
+* Update API for 1.1 in MixerProxy (no-longer experimental).
 * Update API for 1.1 in TransportProxy.
-* Arranger not experimental anymore, remove comment and param to create.
 * Added PreferencesProxy stub (need to figure out how the system works).
 
 # v0.1.8
