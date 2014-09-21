@@ -6,6 +6,7 @@ Requires Bitwig 1.1
     - getCrossfadeMode
     - setCrossfadeMode
     - toggleCrossfadeMode
+    - getSelectedSlots
 * Update API for 1.1 in ApplicationProxy.
 * Update API for 1.1 in ArrangerProxy (no-longer experimental).
 * Update API for 1.1 in CursorDeviceProxy.
