@@ -11,6 +11,7 @@ Requires Bitwig 1.1
 * Update API for 1.1 in CursorDeviceProxy.
 * Update API for 1.1 in MixerProxy (no-longer experimental).
 * Update API for 1.1 in TransportProxy.
+* Replaced all in 1.1 deprecated functions.
 * Added PreferencesProxy stub (need to figure out how the system works).
 
 # v0.1.8
