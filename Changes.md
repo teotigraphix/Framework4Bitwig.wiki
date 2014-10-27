@@ -14,6 +14,8 @@ Requires Bitwig 1.1
 * Update API for 1.1 in TransportProxy.
 * Replaced all in 1.1 deprecated functions.
 * Implemented ApplicationProxy.quantize (only works if clip is already focused in editor).
+* New function MasterTrackProxy.resetVolume
+* New function MasterTrackProxy.resetPan
 
 # v0.1.8
 * New function Scales.getDrumRangeText
