@@ -1,5 +1,10 @@
 # v0.1.9 (unreleased)
 Requires Bitwig 1.1
+* Implemented in AbstractTrackBankProxy, addColorObserver() for track colors.
+* Implemented in CursorDeviceProxy, addColorObserver() to drum pad bank for pad colors.
+* New functions in AbstractTrackBankProxy
+    - AbstractTrackBankProxy.getColorEntry()
+    - AbstractTrackBankProxy.getColorIndex()
 * Added support for Polyphonic Aftertouch
 * TransportProxy.setCrossfade
 * New functions in AbstractTrackBankProxy
