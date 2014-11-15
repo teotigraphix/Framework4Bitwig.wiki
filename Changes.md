@@ -1,5 +1,6 @@
 # v0.1.9 (unreleased)
 Requires Bitwig 1.1
+* Added function AbstractControlSurface.resotoreMode().
 * Added SceneBankProxy and implementation.
 * Implemented in AbstractTrackBankProxy, addColorObserver() for track colors.
 * Implemented in CursorDeviceProxy, addColorObserver() to drum pad bank for pad colors.
