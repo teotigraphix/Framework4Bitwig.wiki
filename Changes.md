@@ -1,4 +1,4 @@
-# v0.1.9 (unreleased)
+# v0.1.9
 Requires Bitwig 1.1
 * Added function AbstractControlSurface.resotoreMode().
 * Added SceneBankProxy and implementation.
