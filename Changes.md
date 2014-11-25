@@ -1,6 +1,6 @@
 # v0.2.0 (Unreleased)
 Requires Bitwig 1.1.1
-
+* Added AbstractTrackBankProxy.toggleIsActivated
 
 # v0.1.9
 Requires Bitwig 1.1
