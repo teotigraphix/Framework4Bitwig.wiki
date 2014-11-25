@@ -1,10 +1,16 @@
 # v0.2.0 (Unreleased)
 Requires Bitwig 1.1.1
-* Added AbstractTrackBankProxy.toggleIsActivated
+* Added AbstractTrackBankProxy.toggleIsActivated()
 * New functions in CursorDeviceProxy
     - CursorDeviceProxy.isWindowOpen()
     - CursorDeviceProxy.toggleWindowOpen()
     - CursorDeviceProxy.enterLayer()
+    - CursorDeviceProxy.isExpanded()
+    - CursorDeviceProxy.toggleExpanded()
+    - CursorDeviceProxy.isMacroSectionVisible()
+    - CursorDeviceProxy.toggleMacroSectionVisible()
+    - CursorDeviceProxy.isParameterPageSectionVisible()
+    - CursorDeviceProxy.toggleParameterPageSectionVisible()
 
 # v0.1.9
 Requires Bitwig 1.1
