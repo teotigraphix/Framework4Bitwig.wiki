@@ -1,3 +1,7 @@
+# v0.2.0
+Requires Bitwig 1.1.1
+
+
 # v0.1.9
 Requires Bitwig 1.1
 * Added function AbstractControlSurface.resotoreMode().
