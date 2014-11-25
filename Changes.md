@@ -1,6 +1,10 @@
 # v0.2.0 (Unreleased)
 Requires Bitwig 1.1.1
 * Added AbstractTrackBankProxy.toggleIsActivated
+* New functions in CursorDeviceProxy
+    - CursorDeviceProxy.isWindowOpen()
+    - CursorDeviceProxy.toggleWindowOpen()
+    - CursorDeviceProxy.enterLayer()
 
 # v0.1.9
 Requires Bitwig 1.1
