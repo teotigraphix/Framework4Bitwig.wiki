@@ -1,4 +1,4 @@
-# v0.2.0
+# v0.2.0 (Unreleased)
 Requires Bitwig 1.1.1
 
 
