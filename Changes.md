@@ -11,6 +11,7 @@ Requires Bitwig 1.1.1
     - CursorDeviceProxy.toggleMacroSectionVisible()
     - CursorDeviceProxy.isParameterPageSectionVisible()
     - CursorDeviceProxy.toggleParameterPageSectionVisible()
+* Renamed slot.isSelected to slot.selected to be consistent with Track.
 
 # v0.1.9
 Requires Bitwig 1.1
