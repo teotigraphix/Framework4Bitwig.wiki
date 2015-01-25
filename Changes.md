@@ -1,4 +1,11 @@
-# v0.2.0 (Unreleased)
+# v0.2.1 (Unreleased)
+Requires Bitwig 1.1.5
+* Added a deactivation hook for modes: AbstractMode.prototype.onDeactivate
+* CursorDeviceProxy
+    - Added several functions to handle paging of direct parameters.
+    - Adapted to 1.1.5 API to monitor direct parameter values
+
+# v0.2.0
 Requires Bitwig 1.1.1
 * Added AbstractTrackBankProxy.toggleIsActivated()
 * New functions in CursorDeviceProxy
