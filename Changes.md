@@ -1,9 +1,52 @@
 # v0.2.1 (Unreleased)
-Requires Bitwig 1.1.5
+Requires Bitwig 1.1.6
 * Added a deactivation hook for modes: AbstractMode.prototype.onDeactivate
+* AbstractTrackBankProxy
+    - Removed nextDeviceBank
+    - Removed previousDeviceBank
 * CursorDeviceProxy
     - Added several functions to handle paging of direct parameters.
     - Adapted to 1.1.5 API to monitor direct parameter values
+    - Added getSiblingDeviceName
+    - Added getPositionInChain
+    - Added getPositionInBank
+    - Added selectNextBank
+    - Added selectPreviousBank
+    - Added getLayerOrDrumPad
+    - Added getSelectedLayerOrDrumPad
+    - Added selectLayerOrDrumPad
+    - Added previousLayerOrDrumPad
+    - Added previousLayerOrDrumPadBank
+    - Added nextLayerOrDrumPad
+    - Added nextLayerOrDrumPadBank
+    - Added enterLayerOrDrumPad
+    - Added selectFirstDeviceInLayerOrDrumPad
+    - Added canScrollLayersOrDrumPadsUp
+    - Added canScrollLayersOrDrumPadsDown
+    - Added scrollLayersOrDrumPadsPageUp
+    - Added scrollLayersOrDrumPadsPageDown
+    - Added changeLayerOrDrumPadVolume
+    - Added changeLayerOrDrumPadPan
+    - Added toggleLayerOrDrumPadMute
+    - Added toggleLayerOrDrumPadSolo
+    - Added previousLayer
+    - Added previousLayerBank
+    - Added nextLayer
+    - Added nextLayerBank
+    - Added getSelectedDrumPad
+    - Added selectDrumPad
+    - Added previousDrumPad
+    - Added previousDrumPadBank
+    - Added nextDrumPad
+    - Added nextDrumPadBank
+    - Added enterDrumPad
+    - Added changeDrumPadVolume
+    - Added changeDrumPadPan
+    - Added toggleDrumPadMute
+    - Added toggleDrumPadSolo
+    - Added selectFirstDeviceInDrumPad
+    - Added canScrollDrumPadsUp
+    - Added canScrollDrumPadsDown
 
 # v0.2.0
 Requires Bitwig 1.1.1
