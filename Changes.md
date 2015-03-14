@@ -1,4 +1,7 @@
-# v0.2.1 (Unreleased)
+# v0.2.2 (Unreleased)
+* Added piano style matrix incl. related functions to Scales.
+
+# v0.2.1
 Requires Bitwig 1.1.6
 * Added a deactivation hook for modes: AbstractMode.prototype.onDeactivate
 * AbstractTrackBankProxy
