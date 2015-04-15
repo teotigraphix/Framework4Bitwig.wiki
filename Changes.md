@@ -1,4 +1,8 @@
 # v0.2.2 (Unreleased)
+* ApplicationProxy Added active engine impl 
+    * isEngineActive()
+    * setEngineActive()
+    * toggleEngineActive()
 * Added piano style matrix incl. related functions to Scales.
 
 # v0.2.1
