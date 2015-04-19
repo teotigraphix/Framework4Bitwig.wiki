@@ -4,6 +4,7 @@
     * setEngineActive()
     * toggleEngineActive()
 * Added piano style matrix incl. related functions to Scales.
+* Added monitoring of master track color
 
 # v0.2.1
 Requires Bitwig 1.1.6
