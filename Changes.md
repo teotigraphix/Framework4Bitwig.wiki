@@ -1,4 +1,9 @@
-# v0.2.2 (Unreleased)
+# v0.3 (Unreleased)
+* Added new wrapper class for browser API. 
+* Removed old preset API. 
+* Added reset functions for layer parameters.
+
+# v0.2.2
 * ApplicationProxy Added active engine impl 
     * isEngineActive()
     * setEngineActive()
