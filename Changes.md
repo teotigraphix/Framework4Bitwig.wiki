@@ -2,6 +2,8 @@
 * Added new wrapper class for browser API. 
 * Removed old preset API. 
 * Added reset functions for layer parameters.
+* TransportProxy
+    * Added isAutomationOverride
 
 # v0.2.2
 * ApplicationProxy Added active engine impl 
