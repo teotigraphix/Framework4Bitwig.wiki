@@ -1,5 +1,7 @@
 # v0.3 (Unreleased)
+Requires Bitwig 1.2.x
 * Added new wrapper class for browser API. 
+* Added support for groups
 * Removed old preset API. 
 * Added reset functions for layer parameters.
 * TransportProxy
