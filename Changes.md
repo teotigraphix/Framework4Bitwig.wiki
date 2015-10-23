@@ -1,4 +1,8 @@
-# v0.3 (Unreleased)
+# v1.0
+Requires Bitwig 1.3
+* First official release.
+
+# v0.3
 Requires Bitwig 1.2.x
 * Added new wrapper class for browser API. 
 * Added support for groups
