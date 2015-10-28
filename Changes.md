@@ -1,3 +1,7 @@
+# v1.0.1 (Unreleased)
+* Fixed: Endless selection of different tracks when left/right button were quickly pushed
+* Fixed: Wrong upper bound for Groove on function.
+
 # v1.0
 Requires Bitwig 1.3
 * First official release.
