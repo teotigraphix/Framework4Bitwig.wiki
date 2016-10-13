@@ -1,4 +1,5 @@
 #2.0 (unreleased)
+Requires 1.3.14
 * Removed ApplicationProxy.prototype.quantize
 * CursorClipProxy.quantize and CursorClipProxy.transpose
 * Added accent and quantize settings to AbstractConfig
