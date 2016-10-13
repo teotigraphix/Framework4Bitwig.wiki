@@ -1,12 +1,24 @@
-# v1.0.1 (Unreleased)
+#1.5
+* Added helper functions to MidiInput
+* Added AbstractConfig file for commonly used options. 
+* Added abstract class for sequencer views.
+* Introduced harmonized note and raindrops sequencer views.
+* Added base class for drum views.
+* Added on-screen notification for grid resolutions
+* Added helper functions for mute and solo buttons.
+* Added hook function for translating grids which do not send midi notes from 36-100.
+* New 8th centered layout modes.
+* Added plugin mechanism to prevent clip selection on clip launch.
+
+#1.0.1
 * Fixed: Endless selection of different tracks when left/right button were quickly pushed
 * Fixed: Wrong upper bound for Groove on function.
 
-# v1.0
+#1.0
 Requires Bitwig 1.3
 * First official release.
 
-# v0.3
+#0.3
 Requires Bitwig 1.2.x
 * Added new wrapper class for browser API. 
 * Added support for groups
@@ -15,7 +27,7 @@ Requires Bitwig 1.2.x
 * TransportProxy
     * Added isAutomationOverride
 
-# v0.2.2
+#0.2.2
 * ApplicationProxy Added active engine impl 
     * isEngineActive()
     * setEngineActive()
@@ -23,7 +35,7 @@ Requires Bitwig 1.2.x
 * Added piano style matrix incl. related functions to Scales.
 * Added monitoring of master track color
 
-# v0.2.1
+#0.2.1
 Requires Bitwig 1.1.6
 * Added a deactivation hook for modes: AbstractMode.prototype.onDeactivate
 * AbstractTrackBankProxy
@@ -73,7 +85,7 @@ Requires Bitwig 1.1.6
     - Added canScrollDrumPadsUp
     - Added canScrollDrumPadsDown
 
-# v0.2.0
+#0.2.0
 Requires Bitwig 1.1.1
 * Added AbstractTrackBankProxy.toggleIsActivated()
 * New functions in CursorDeviceProxy
@@ -88,7 +100,7 @@ Requires Bitwig 1.1.1
     - CursorDeviceProxy.toggleParameterPageSectionVisible()
 * Renamed slot.isSelected to slot.selected to be consistent with Track.
 
-# v0.1.9
+#0.1.9
 Requires Bitwig 1.1
 * Added function AbstractControlSurface.resotoreMode().
 * Added SceneBankProxy and implementation.
@@ -114,7 +126,7 @@ Requires Bitwig 1.1
 * New function MasterTrackProxy.resetVolume
 * New function MasterTrackProxy.resetPan
 
-# v0.1.8
+#0.1.8
 * New function Scales.getDrumRangeText
 * New function Scales.formatDrumNote
 * New function Scales.formatNoteAndOctave
@@ -123,14 +135,14 @@ Requires Bitwig 1.1
 * Fixed previously introduced bug in AbstractControlSurface.isPressed
 * Fixed problem with clip recording counter if controller has a different pad number as 64.
 
-# v0.1.7
+#0.1.7
 * New function Model.hasRecordingState
 * New function AbstractControlSurface.getView
 * New function createDeviceDiscoveryPairs to lookup 'simple' devices
 * Removed function Scales.getSequencerColor which was identical to Scales.getColor
 * Removed specific Push colors from Scales.getColor, you can now set the colors of your controller view the new Scales.SCALE_COLOR_XXX attributes.
 
-# v0.1.6
+#0.1.6
 Fully API compatible to last version
 * Model
   - Constructor can be parametrized with the number of tracks, scenes and sends.
@@ -150,7 +162,7 @@ Fully API compatible to last version
   - Stores the current perspective in ApplicationProxy.perspective
 * Bugfix: setPendingMode did not work on first call if the mode was identical to the default mode
 
-# v0.1.5
+#0.1.5
 * Added EffectTrackBankProxy
   - Model.toggleCurrentTrackBank
   - Model.getCurrentTrackBank
@@ -166,22 +178,22 @@ Fully API compatible to last version
 * Added Arranger and Mixer class. Note that the Bitwig API is a bit experimental in that area. Might crash Bitwig.
 * Set License to LGPL
 
-# v0.1.4
+#0.1.4
 Fully API compatible to last version
 * Added feature to consume a pressed surface button. This allows to prevent the button UP event.
 * Added CursorClipProxy.clearRow
 
-# v0.1.3
+#0.1.3
 Fully API compatible to last version
 * New class CursorClipProxy
 * Code cleanup
 
-# v0.1.2
+#0.1.2
 Fully API compatible to last version
 * TrackBankProxy, MasterTrackProxy
 * Re-enabled VU Observers.
 
-# v0.1.1
+#0.1.1
 Fully API compatible to last version
 * AbstractControlSurface
     * Added new getDisplay function. Use instead of direct accessing display.
@@ -196,5 +208,5 @@ Fully API compatible to last version
 * ClassLoader
     * Added - FRAMEWORK_4_BITWIG_VERSION constant.
 
-# v0.1.0
+#0.1.0
 * Initial Port from Push4Bitwig
