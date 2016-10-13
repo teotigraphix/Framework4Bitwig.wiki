@@ -1,3 +1,8 @@
+#2.0 (unreleased)
+* Removed ApplicationProxy.prototype.quantize
+* CursorClipProxy.quantize and CursorClipProxy.transpose
+* Added accent and quantize settings to AbstractConfig
+
 #1.5
 * Added helper functions to MidiInput
 * Added AbstractConfig file for commonly used options. 
