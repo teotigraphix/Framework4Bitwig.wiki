@@ -4,6 +4,7 @@ Requires 1.3.14
 * Removed ApplicationProxy.prototype.quantize
 * CursorClipProxy.quantize and CursorClipProxy.transpose
 * Added accent and quantize settings to AbstractConfig
+* Fixed: Scale not updated in sequencers when changed
 
 #1.5
 * Added helper functions to MidiInput
