@@ -1,9 +1,13 @@
-#2.0 (unreleased)
-Requires 1.3.14
+#1.6
+Requires 1.3.15
+* Added sendMidiEvent to AbstractControlSurface
+* Renamed Utilities.change*Value parameter to prevent confusion
+* Changed change* methods to use inc instead of set.
 * Use different colors for note starts and lengths in note and drum sequencer.
 * Removed ApplicationProxy.prototype.quantize
 * CursorClipProxy.quantize and CursorClipProxy.transpose
 * Added accent and quantize settings to AbstractConfig
+* Support for new 1.3.15 API functions.
 * Fixed: Scale not updated in sequencers when changed
 
 #1.5
