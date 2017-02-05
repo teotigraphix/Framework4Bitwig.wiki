@@ -6,8 +6,13 @@ Requires Bitwig 2.0+
     * Added getSelectedContentType
     * Added browseToInsertBeforeDevice
     * Added browseToInsertAfterDevice
+    * Added isActive
+    * Added getFilterColumn
+    * Added getFilterColumnCount
+    * Added getResultColumn
     * Removed get*Session
-* Removed BrowserSessionProxy (browser session are no longer necessary)
+* Removed BrowserSessionProxy (browser session are no longer necessary, relevant functions are moved to BrowserProxy)
+
 * CursorDeviceProxy
     * Added getModulatedValue
     * Added setLayerOrDrumPadColor
