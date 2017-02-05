@@ -1,5 +1,36 @@
+#2.0 (unreleased)
+Requires Bitwig 2.0+
+* Switched to Bitwig API v2
+* BrowserProxy
+    * Added isPresetContentType
+    * Added getSelectedContentType
+    * Added browseToInsertBeforeDevice
+    * Added browseToInsertAfterDevice
+    * Removed get*Session
+* Removed BrowserSessionProxy (browser session are no longer necessary)
+* CursorDeviceProxy
+    * Added getModulatedValue
+    * Added setLayerOrDrumPadColor
+    * Added toggleLayerOrDrumPadIsActivated
+    * Removed getCommonParameter
+    * Removed getEnvelopeParameter
+    * Removed getMacro
+    * Removed getModulationSource
+    * Removed getCommonParam
+    * Removed getEnvelopeParam
+    * Removed getMacroParam
+    * Removed getModulationParam
+    * Removed isMacroSectionVisible
+    * Removed toggleMacroSectionVisible
+    * Removed isMacroMapping
+* Added AbstractTrackBankProxy.setTrackColor
+* Added MasterTrackProxy.setColor
+* Added CursorClipProxy.setColor
+* Added Model.getProject
+* Fixed: AbstractDrumView.prototype.onSelect did not call parent function
+
 #1.6
-Requires 1.3.15
+Requires Bitwig 1.3.15+
 * Added sendMidiEvent to AbstractControlSurface
 * Renamed Utilities.change*Value parameter to prevent confusion
 * Changed change* methods to use inc instead of set.
