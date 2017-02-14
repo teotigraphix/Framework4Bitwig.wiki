@@ -12,6 +12,8 @@ Requires Bitwig 2.0+
     * Added getResultColumn
     * Removed get*Session
 * Removed BrowserSessionProxy (browser session are no longer necessary, relevant functions are moved to BrowserProxy)
+* Added onDeactivate hook to views. This can be used for deactivating unused observers.
+* Added CursorDeviceProxy.enableObservers
 * Removed Model.getUserControlBank
 * Removed UserControlBankProxy
 
